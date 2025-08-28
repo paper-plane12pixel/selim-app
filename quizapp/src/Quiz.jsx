@@ -21,7 +21,7 @@ function Quiz({questions}) {
   const nextQuestion = () => {
     if (currentIndex < questions.length - 1) {
       setCurrentIndex(currentIndex + 1);
-      setSelected(null); // reset for next question
+      setSelected(null); 
     } else {
       alert(`Quiz finished! Your score: ${score}/${questions.length}`);
     }
@@ -30,7 +30,7 @@ function Quiz({questions}) {
   const prevQuestion = () => {
     if (currentIndex > 0) {
       setCurrentIndex(currentIndex - 1);
-      setSelected(null); // reset for previous question
+      setSelected(null);
     }
   };
 
