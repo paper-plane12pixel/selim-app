@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What is the atomic number of oxygen?",
+    "options": ["A) 6", "B) 8", "C) 10"],
+    "answer": "B"
+  },
+  {
+    "question": "Which element has the chemical symbol 'Na'?",
+    "options": ["A) Nitrogen", "B) Sodium", "C) Neon"],
+    "answer": "B"
+  },
+  {
+    "question": "What type of bond is formed when electrons are shared?",
+    "options": ["A) Ionic", "B) Covalent", "C) Metallic"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the pH of a neutral solution at 25°C?",
+    "options": ["A) 7", "B) 0", "C) 14"],
+    "answer": "A"
+  },
+  {
+    "question": "Which gas is produced during photosynthesis?",
+    "options": ["A) Carbon dioxide", "B) Oxygen", "C) Nitrogen"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the most abundant gas in the atmosphere?",
+    "options": ["A) Oxygen", "B) Nitrogen", "C) Carbon dioxide"],
+    "answer": "B"
+  },
+  {
+    "question": "Which acid is found in the stomach?",
+    "options": ["A) Sulfuric acid", "B) Hydrochloric acid", "C) Nitric acid"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the chemical formula for methane?",
+    "options": ["A) CH4", "B) C2H6", "C) CO2"],
+    "answer": "A"
+  },
+  {
+    "question": "Which particle determines the identity of an element?",
+    "options": ["A) Neutron", "B) Proton", "C) Electron"],
+    "answer": "B"
+  },
+  {
+    "question": "What is Avogadro’s number?",
+    "options": ["A) 6.022 × 10^23", "B) 9.81 × 10^9", "C) 1.60 × 10^-19"],
+    "answer": "A"
+  },
+  {
+    "question": "Which element is liquid at room temperature?",
+    "options": ["A) Mercury", "B) Sodium", "C) Calcium"],
+    "answer": "A"
+  },
+  {
+    "question": "Which type of reaction involves electron transfer?",
+    "options": ["A) Redox", "B) Neutralization", "C) Precipitation"],
+    "answer": "A"
+  },
+  {
+    "question": "Which gas turns limewater milky?",
+    "options": ["A) Oxygen", "B) Carbon dioxide", "C) Sulfur dioxide"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the common name for NaCl?",
+    "options": ["A) Baking soda", "B) Table salt", "C) Washing soda"],
+    "answer": "B"
+  },
+  {
+    "question": "Which element is the lightest?",
+    "options": ["A) Hydrogen", "B) Helium", "C) Lithium"],
+    "answer": "A"
+  },
+  {
+    "question": "What is the molar mass of water (H2O)?",
+    "options": ["A) 16 g/mol", "B) 18 g/mol", "C) 20 g/mol"],
+    "answer": "B"
+  },
+  {
+    "question": "Which element is used in pencil lead?",
+    "options": ["A) Carbon (Graphite)", "B) Lead", "C) Zinc"],
+    "answer": "A"
+  },
+  {
+    "question": "Which type of bond holds NaCl together?",
+    "options": ["A) Covalent", "B) Ionic", "C) Hydrogen"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the strongest type of chemical bond?",
+    "options": ["A) Covalent", "B) Ionic", "C) Metallic"],
+    "answer": "A"
+  },
+  {
+    "question": "Which gas is commonly known as laughing gas?",
+    "options": ["A) Nitrous oxide (N2O)", "B) Carbon monoxide (CO)", "C) Ozone (O3)"],
+    "answer": "A"
+  }
+]

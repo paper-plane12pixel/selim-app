@@ -1,0 +1,54 @@
+.questionCard {
+
+  margin: 20px;
+}
+
+.optionsBox {
+  display: flex;
+  align-items: center;
+  margin: 20px auto;
+  flex-direction: column;
+  list-style: none;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #ccc;
+  max-width: 400px;
+}
+h2{
+    font-family: monospace;
+    font-size:3em ;
+    text-align: center;
+}
+
+.option {
+  margin: 5px 0;
+}
+
+.optionButton {
+
+  padding: 10px;
+  font-size: 1.5rem;
+  min-width: 200px;
+  text-align: left;
+  cursor: pointer;
+  background-color: #ddd;
+  border: none;
+  border-radius: 6px;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.optionButton:hover:not(:disabled):not(.correct):not(.wrong) {
+  background-color: #bfb3ff;
+  transform: translateX(5px);
+  font-weight: bold;
+}
+
+.optionButton.correct {
+  background-color: #4caf50;
+  color: white;
+}
+
+.optionButton.wrong {
+  background-color: #f44336;
+  color: white;
+}

@@ -1,0 +1,72 @@
+.profileBox{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    border:2px solid black;
+    box-shadow: 5px 5px 5px grey;
+    max-width: 500px;
+    margin: auto;
+    margin-top: 50px;
+    padding: 30px;
+    padding-top: 70px;
+}
+.profileBox img{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    border: 2px solid grey;
+    justify-content: center;
+    align-items: center;
+}
+.optionsList{
+        min-width: 400px;
+
+    display: flex;
+    flex-direction: column;
+    margin: 100px;
+    background-color: rgba(128, 128, 128, 0.349);
+    padding: 40px;
+    list-style: none;
+    border-radius: 20px;
+}
+.optionsList li{
+    font-family: monospace;
+    font-size: 2.5em;
+    margin: 20px;
+    font-weight: bold;
+    padding: 20px;
+    border-radius: 15px;
+}
+.optionsList li:hover{
+    background-color: rgb(167, 188, 255);
+    cursor: pointer;
+    margin-left: 40px;
+    transition: 0.5s ease-in-out;
+
+}
+.quizModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: white;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.closeBtn {
+  align-self: flex-start;
+  background: none;
+  border: none;
+  font-size: 50px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  padding: 40px 0px 0px 40px;
+}
+

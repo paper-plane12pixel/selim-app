@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What is the basic unit of life?",
+    "options": ["A) Cell", "B) Atom", "C) Tissue"],
+    "answer": "A"
+  },
+  {
+    "question": "Which organelle is known as the powerhouse of the cell?",
+    "options": ["A) Nucleus", "B) Mitochondria", "C) Ribosome"],
+    "answer": "B"
+  },
+  {
+    "question": "Which molecule carries genetic information?",
+    "options": ["A) RNA", "B) DNA", "C) Protein"],
+    "answer": "B"
+  },
+  {
+    "question": "What pigment is responsible for photosynthesis?",
+    "options": ["A) Hemoglobin", "B) Chlorophyll", "C) Carotene"],
+    "answer": "B"
+  },
+  {
+    "question": "Which blood cells help fight infections?",
+    "options": ["A) Red blood cells", "B) White blood cells", "C) Platelets"],
+    "answer": "B"
+  },
+  {
+    "question": "What process produces gametes?",
+    "options": ["A) Mitosis", "B) Meiosis", "C) Binary fission"],
+    "answer": "B"
+  },
+  {
+    "question": "Which part of the brain controls balance?",
+    "options": ["A) Cerebellum", "B) Cerebrum", "C) Medulla"],
+    "answer": "A"
+  },
+  {
+    "question": "Which vitamin is produced when the skin is exposed to sunlight?",
+    "options": ["A) Vitamin C", "B) Vitamin D", "C) Vitamin B12"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the functional unit of the kidney?",
+    "options": ["A) Nephron", "B) Alveoli", "C) Villus"],
+    "answer": "A"
+  },
+  {
+    "question": "Which gas do humans exhale?",
+    "options": ["A) Oxygen", "B) Carbon dioxide", "C) Nitrogen"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the largest organ in the human body?",
+    "options": ["A) Liver", "B) Skin", "C) Heart"],
+    "answer": "B"
+  },
+  {
+    "question": "Which part of the cell contains the genetic material?",
+    "options": ["A) Cytoplasm", "B) Nucleus", "C) Ribosome"],
+    "answer": "B"
+  },
+  {
+    "question": "Which process converts glucose into energy?",
+    "options": ["A) Photosynthesis", "B) Respiration", "C) Fermentation"],
+    "answer": "B"
+  },
+  {
+    "question": "Which blood type is the universal donor?",
+    "options": ["A) AB+", "B) O-", "C) A+"],
+    "answer": "B"
+  },
+  {
+    "question": "Which kingdom do mushrooms belong to?",
+    "options": ["A) Plantae", "B) Fungi", "C) Protista"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the main function of red blood cells?",
+    "options": ["A) Transport oxygen", "B) Fight infection", "C) Clot blood"],
+    "answer": "A"
+  },
+  {
+    "question": "Which part of the human body produces insulin?",
+    "options": ["A) Pancreas", "B) Liver", "C) Stomach"],
+    "answer": "A"
+  },
+  {
+    "question": "What type of joint is found in the shoulder?",
+    "options": ["A) Ball and socket", "B) Hinge", "C) Pivot"],
+    "answer": "A"
+  },
+  {
+    "question": "What structure connects muscles to bones?",
+    "options": ["A) Ligaments", "B) Tendons", "C) Cartilage"],
+    "answer": "B"
+  },
+  {
+    "question": "Which blood vessels carry blood away from the heart?",
+    "options": ["A) Veins", "B) Arteries", "C) Capillaries"],
+    "answer": "B"
+  }
+]

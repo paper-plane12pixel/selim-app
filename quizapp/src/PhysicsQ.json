@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What is the SI unit of force?",
+    "options": ["A) Joule", "B) Newton", "C) Watt"],
+    "answer": "B"
+  },
+  {
+    "question": "Which law states that the acceleration of an object is proportional to the net force acting on it?",
+    "options": ["A) Newton’s First Law", "B) Newton’s Second Law", "C) Newton’s Third Law"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the speed of light in vacuum approximately?",
+    "options": ["A) 3.0 × 10^8 m/s", "B) 3.0 × 10^6 m/s", "C) 3.0 × 10^10 m/s"],
+    "answer": "A"
+  },
+  {
+    "question": "Which energy conversion occurs in a hydroelectric power station?",
+    "options": ["A) Kinetic → Electrical", "B) Gravitational → Electrical", "C) Chemical → Electrical"],
+    "answer": "B"
+  },
+  {
+    "question": "What does Ohm’s Law state?",
+    "options": ["A) V = IR", "B) P = VI", "C) Q = It"],
+    "answer": "A"
+  },
+  {
+    "question": "Which particle has no charge?",
+    "options": ["A) Proton", "B) Neutron", "C) Electron"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the unit of power?",
+    "options": ["A) Watt", "B) Volt", "C) Ampere"],
+    "answer": "A"
+  },
+  {
+    "question": "Which type of wave requires a medium to propagate?",
+    "options": ["A) Electromagnetic waves", "B) Sound waves", "C) Light waves"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the gravitational field strength on Earth?",
+    "options": ["A) 9.8 N/kg", "B) 10.8 N/kg", "C) 8.8 N/kg"],
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following is a scalar quantity?",
+    "options": ["A) Velocity", "B) Force", "C) Speed"],
+    "answer": "C"
+  },
+  {
+    "question": "In projectile motion (ignoring air resistance), what remains constant?",
+    "options": ["A) Vertical velocity", "B) Horizontal velocity", "C) Acceleration"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the unit of electric charge?",
+    "options": ["A) Coulomb", "B) Tesla", "C) Ohm"],
+    "answer": "A"
+  },
+  {
+    "question": "Which of these is NOT a fundamental force of nature?",
+    "options": ["A) Gravitational", "B) Electromagnetic", "C) Frictional"],
+    "answer": "C"
+  },
+  {
+    "question": "Which law explains why rockets move forward when gases are expelled backward?",
+    "options": ["A) Newton’s First Law", "B) Newton’s Second Law", "C) Newton’s Third Law"],
+    "answer": "C"
+  },
+  {
+    "question": "What is the kinetic energy formula?",
+    "options": ["A) 1/2 mv^2", "B) mgh", "C) Fd"],
+    "answer": "A"
+  },
+  {
+    "question": "Which phenomenon explains why we see a rainbow?",
+    "options": ["A) Reflection", "B) Refraction & Dispersion", "C) Diffraction"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the charge of an electron?",
+    "options": ["A) +1.6 × 10^-19 C", "B) -1.6 × 10^-19 C", "C) 0"],
+    "answer": "B"
+  },
+  {
+    "question": "Which of these describes resonance?",
+    "options": ["A) A system oscillating at its natural frequency", "B) A system oscillating with zero damping", "C) A system oscillating with constant force"],
+    "answer": "A"
+  },
+  {
+    "question": "Which law of thermodynamics states that energy cannot be created or destroyed?",
+    "options": ["A) Zeroth Law", "B) First Law", "C) Second Law"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the unit of frequency?",
+    "options": ["A) Hertz", "B) Joule", "C) Pascal"],
+    "answer": "A"
+  }
+]
